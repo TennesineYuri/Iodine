@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Iodine</string>
+    <string name="iodine_service_desc">Triggers Iodine GPU animations smoothly when you unlock your Pixel 8. Does not read screen content.</string>
+</resources>
